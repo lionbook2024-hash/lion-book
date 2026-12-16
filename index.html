@@ -490,6 +490,21 @@
             }
         }
 
+        /* Hero key points */
+        .hero-content-section h1 { font-size: 1.9rem; margin-bottom: 20px; }
+        .hero-subtitle { font-size: 1.15rem; color: #5A4A3A; line-height: 1.8; max-width: 640px; margin: 0 auto 20px; }
+        .key-points { list-style: none; max-width: 520px; margin: 0 auto 20px; padding: 0; text-align: right; }
+        .key-points li { background: white; border-radius: 12px; padding: 10px 16px; margin: 8px 0; box-shadow: 0 2px 10px rgba(72, 201, 176, 0.1); font-size: 1.05rem; color: #4A3A2A; }
+        .hero-price { font-size: 1.6rem; font-weight: 800; color: #196F3D; margin: 10px 0 0; }
+        .hero-price s { font-size: 1.1rem; color: #999; font-weight: 400; margin-right: 8px; }
+        .book-details { font-size: 0.95rem; color: #6F4E37; margin-top: 10px; }
+        .top-reviews { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; max-width: 900px; margin: 35px auto 0; align-items: start; }
+        @media (max-width: 768px) {
+            .hero-content-section h1 { font-size: 1.45rem; }
+            .hero-subtitle { font-size: 1rem; }
+            .key-points li { font-size: 0.95rem; }
+        }
+
         /* Sticky Order Button - Small Side Button */
         .sticky-order-btn {
             position: fixed;
@@ -591,7 +606,7 @@
 <body>
     <!-- Top Banner -->
     <div style="background: linear-gradient(135deg, #FFF3CD 0%, #FFE8A3 100%); color: #7A4F00; text-align: center; padding: 12px 20px; font-size: 1rem; font-weight: 700; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
-        🎁 העניקו לילדיכם כלי ותובנה לחיים 😊 הזמינו עכשיו!! משלוח מהיר ב-15 ₪ בלבד | חינם בקניית 2 ספרים ומעלה
+        🦁 55 ₪ במקום 78 ₪ | משלוח 15 ₪, ובקניית 2 ספרים ומעלה המשלוח חינם
     </div>
 
     <header role="banner" style="position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); border: 0;">
@@ -603,39 +618,80 @@
     <section class="hero">
         <div class="container">
             <div class="book-cover-hero">
-                <img src="hero-cover-illustration.jpg" alt="איור מקסים של אריה שוכב ביער ירוק עם חיות יער - כריכת ספר האריה שידע שהוא אריה">
+                <img src="cover.jpg" alt="כריכת הספר האריה שידע שהוא אריה: אריה שוכב ביער, ולידו שועל ועכבר">
             </div>
         </div>
     </section>
 
     <section class="hero-content-section">
         <div class="container">
-            <p style="font-size: 1.75rem; color: #4A7C59; font-weight: 800; line-height: 1.6; margin: 0 0 25px 0;">
-                איך עוזרים לילד להיות בטוח בעצמו גם בסביבה החברתית?
-            </p>
+            <h1>ספר שעוזר לילד שלך להישאר בטוח בעצמו, גם כשמישהו אומר לו אחרת</h1>
 
-            <div class="book-title">הָאַרְיֵה שֶׁיָּדַע שֶׁהוּא אַרְיֵה</div>
+            <div class="book-title" style="margin: 15px 0 20px;">הָאַרְיֵה שֶׁיָּדַע שֶׁהוּא אַרְיֵה</div>
 
-            <p style="font-size: 1.05rem; color: #6F4E37; line-height: 1.8; margin: 18px 0 8px 0;">
-                ספר המעניק כלים ותובנות לחיזוק הביטחון העצמי והערך העצמי 🦁
-            </p>
+            <p class="hero-subtitle">אריה צעיר פוגש שועל ועכבר שמתעקשים שהוא בכלל לא אריה. סיפור מחורז להקראה משותפת, שפותח שיחה על מי שאנחנו באמת.</p>
 
-            <p style="font-size: 0.95rem; color: #6F4E37; font-style: italic; margin: 12px 0 4px 0; font-weight: 500;">
+            <ul class="key-points">
+                <li>🦁 מגיל 4, מנוקד ונעים להקראה</li>
+                <li>💪 מחזק ביטחון עצמי מבפנים, שלא תלוי במה שאחרים אומרים</li>
+                <li>💬 מדריך שיחה להורים בחינם, עם שאלות ופעילויות</li>
+                <li>📦 משלוח 15 ₪, ומ-2 ספרים המשלוח חינם</li>
+            </ul>
+
+            <p class="hero-price">55 ₪ <s>78 ₪</s></p>
+
+            <a href="#order" class="cta-button" style="background: linear-gradient(135deg, #196F3D 0%, #145A32 100%); border: 2px solid #0E6027; color: white; margin-top: 12px;">🦁 להזמנת הספר</a>
+
+            <p style="margin: 6px 0 0;"><a href="#about" style="color: #4A7C59; font-weight: 600;">📖 על מה הספר?</a></p>
+            <p style="margin: 6px 0 0;"><a href="#gan" style="color: #4A7C59; font-weight: 600;">🧸 גננת? הספר מגיע עם מדריך לפעילות בגן ➜</a></p>
+
+            <p style="font-size: 0.95rem; color: #6F4E37; font-style: italic; margin: 22px 0 4px 0; font-weight: 500;">
                 מאת: רוני קמפיאס | איורים: אנאקשי גוסוואמי
             </p>
-            <p style="font-size: 0.9rem; color: #8B7355; font-style: italic; margin: 0 0 24px 0;">
+            <p style="font-size: 0.9rem; color: #8B7355; font-style: italic; margin: 0 0 10px 0;">
                 עריכה לשונית: אביבה גרבורג
             </p>
 
-            <a href="#about" class="cta-button" style="background: linear-gradient(135deg, #196F3D 0%, #145A32 100%); border: 2px solid #0E6027; color: white; margin-top: 8px;">📖 על מה הספר?</a>
-
-            <div style="margin-top: 35px;">
+            <div style="margin-top: 25px;">
                 <video src="book-clip.mp4" autoplay loop muted playsinline controls style="width:100%; max-width:800px; height:auto; display:block; margin:20px auto; border-radius:12px; box-shadow: 0 8px 30px rgba(0,0,0,0.15);"></video>
+            </div>
+        </div>
+    </section>
 
-            <div style="text-align: center; margin-top: 20px;">
-                <a href="#guide" class="cta-button secondary" style="font-size: 1rem;">💬 איך להפוך את הקריאה לשיח משמעותי?</a>
+    <section style="background: #FAF7F2; padding: 60px 20px;">
+        <div class="container">
+            <h2 style="text-align: center; color: #196F3D; font-size: 1.8rem; margin-bottom: 30px;">💛 מה אומרים הורים על הספר?</h2>
+            <div style="display: flex; justify-content: center;">
+                <video
+                    autoplay
+                    loop
+                    muted
+                    playsinline
+                    controls
+                    style="width: 100%; max-width: 450px; border-radius: 16px; box-shadow: 0 8px 30px rgba(0,0,0,0.15);"
+                    aria-label="סרטון פידבקים מהורים על הספר האריה שידע שהוא אריה">
+                    <source src="reviews-feedback3.mp4" type="video/mp4">
+                    הדפדפן שלך אינו תומך בהצגת וידאו.
+                </video>
             </div>
+            <div class="top-reviews">
+                <div style="background: linear-gradient(135deg, #D4AF37 0%, #C9A959 100%); padding: 4px; border-radius: 12px; box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3);">
+                    <div style="background: white; border-radius: 10px; overflow: hidden;">
+                        <img src="feedback7.jpg" alt="רציתי להגיד שהספר מקסים" style="width: 100%; height: auto; display: block;" loading="lazy">
+                    </div>
+                </div>
+                <div style="background: linear-gradient(135deg, #D4AF37 0%, #C9A959 100%); padding: 4px; border-radius: 12px; box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3);">
+                    <div style="background: white; border-radius: 10px; overflow: hidden;">
+                        <img src="feedback12.jpg" alt="רכשתי ונהניתי מאוד, ממליצה בחום" style="width: 100%; height: auto; display: block;" loading="lazy">
+                    </div>
+                </div>
+                <div style="background: linear-gradient(135deg, #D4AF37 0%, #C9A959 100%); padding: 4px; border-radius: 12px; box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3);">
+                    <div style="background: white; border-radius: 10px; overflow: hidden;">
+                        <img src="feedback15.jpg" alt="ספר שהבנות שלי יודעות בעל פה" style="width: 100%; height: auto; display: block;" loading="lazy">
+                    </div>
+                </div>
             </div>
+            <p style="text-align: center; margin-top: 25px;"><a href="#reviews" style="color: #196F3D; font-weight: 700;">לעוד המלצות של הורים ⬇️</a></p>
         </div>
     </section>
 
@@ -656,135 +712,18 @@
             <div class="about-content">
                 <h3>הָאַרְיֵה שֶׁיָּדַע שֶׁהוּא אַרְיֵה</h3>
                 
-                <p>אריה צעיר יוצא לטיול ביער ופוגש שועל ועכבר שמפתיעים אותו - הם טוענים שהוא בכלל לא אריה!</p>
+                <p>אריה צעיר יוצא לטייל ביער, ושועל ועכבר מתעקשים שהוא בכלל לא אריה. הוא מתחיל לפקפק בעצמו, עד שהוא מסתכל פנימה ונזכר מי הוא.</p>
 
-                <p style="text-align: center; font-weight: 700; color: #4A7C59; font-size: 1.1rem;">מה הוא יעשה? ולמה הם חושבים כך?</p>
+                <p>זה רגע שכל ילד מכיר, כשמישהו אומר לו משהו שמערער אותו. הספר נותן לילד דרך להקשיב לעצמו, ולכם פתח לשיחה איתו.</p>
 
-                <p>כל ילד פוגש מתישהו מילים שמערערות, חבר שמרחיק, קבוצה שלא מקבלת. הרגעים האלה יכולים להשאיר סימן בלב.</p>
-
-                <p>הספר <strong>"האריה שידע שהוא אריה"</strong> נכתב מתוך חוויה אישית מאתגרת שהולידה סיפור המשמש ככלי העצמה לילדים ולהורים כאחד - לחיזוק הביטחון העצמי, כך שיהיו לכל ילד כלים לחזק את עצמו גם כשהסביבה החברתית מערערת.</p>
-
-                <p style="text-align: center; color: #4A7C59; font-size: 1rem; font-weight: 600; margin-top: 20px;">⬇️ גללו מטה למדריך ופעילויות העשרה</p>
-                
-                <p style="font-style: italic; color: #4A7C59; font-size: 1.1rem; margin-top: 20px;">הצטרפו למסע עם האריה!</p>
-
-                <p style="text-align: center; color: #6F4E37; font-size: 1rem; margin-top: 10px;">מתאים לקריאה משפחתית | מגיל 4+</p>
+                <p style="text-align: center; color: #6F4E37; font-size: 1rem; margin-top: 10px;">📘 כריכה קשה | 20×20 ס"מ | מגיל 4 | לקריאה משפחתית<!-- אפשר להוסיף כאן: | XX עמודים --></p>
             </div>
 
-            <div class="gallery">
-                <img src="image1.jpg" alt="איור מהספר - אריה ביער">
-                <img src="image2.jpg" alt="איור מהספר - אריה עם חיות">
-                <img src="image3.jpg" alt="איור מהספר - אריה מגלה את עצמו">
-            </div>
-        </div>
-    </section>
-
-    <section style="background: #FAF7F2; padding: 60px 20px;">
-        <div class="container">
-            <h2 style="text-align: center; color: #196F3D; font-size: 1.8rem; margin-bottom: 30px;">מה אומרים על הספר?</h2>
-            <div style="display: flex; justify-content: center;">
-                <video
-                    autoplay
-                    loop
-                    muted
-                    playsinline
-                    controls
-                    style="width: 100%; max-width: 450px; border-radius: 16px; box-shadow: 0 8px 30px rgba(0,0,0,0.15);"
-                    aria-label="סרטון פידבקים מהורים על הספר האריה שידע שהוא אריה">
-                    <source src="reviews-feedback3.mp4" type="video/mp4">
-                    הדפדפן שלך אינו תומך בהצגת וידאו.
-                </video>
-            </div>
-        </div>
-    </section>
-
-    <section class="who-section">
-        <div class="container">
-            <h2>💝 למי הספר מתאים?</h2>
-            <div class="who-grid">
-                <div class="who-card">
-                    <div class="icon">👶</div>
-                    <p><strong>ילדים בגילאי<br>4 ומעלה</strong></p>
-                </div>
-                <div class="who-card">
-                    <div class="icon">👨‍👩‍👧</div>
-                    <p><strong>הורים שמבקשים<br>לחזק את עולמו<br>הרגשי של הילד</strong></p>
-                </div>
-                <div class="who-card">
-                    <div class="icon">🧸</div>
-                    <p><strong>גננות<br>ואנשי חינוך</strong></p>
-                </div>
-                <div class="who-card">
-                    <div class="icon">🎁</div>
-                    <p><strong>מתנה עם<br>משמעות אמיתית</strong></p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="kindergarten-section">
-        <div class="container">
-            <h2>🧸 מתאים גם לגני ילדים</h2>
-            <div class="kindergarten-content">
-                <p><strong>הספר "הָאַרְיֵה שֶׁיָּדַע שֶׁהוּא אַרְיֵה" הוא כלי נהדר לגננות<br>
-                ולמורות שרוצות לפתוח שיחה עם הילדים על זהות, שייכות וביטחון<br>
-                עצמי.</strong></p>
-
-                <p>הסיפור הפשוט מלווה את הילדים דרך מפגש עם מילים שמערערות<br>
-                מבחוץ - ומראה להם איך להביט פנימה, להכיר את עצמם, ולא לתת<br>
-                לכל מילה מבחוץ לקבוע מי הם. הילדים לומדים לראות את הטוב<br>
-                שבתוכם, ומשם - גם את הטוב שקיים באחר שבקבוצה. בנוסף, הסיפור<br>
-                פותח פתח להורים ולגננות לשוחח עם הילד על הדמויות בסיפור,<br>
-                עם מי הוא מזדהה, ומדוע.</p>
-
-                <p>הקראה בקבוצה יכולה לשמש פתיח מצוין לשיחה על:</p>
-                <ul style="text-align: right; max-width: 500px; margin: 0 auto; padding-right: 20px;">
-                    <li>קבלה עצמית וייחודיות של כל ילד</li>
-                    <li>התמודדות עם לחץ חברתי ודחייה</li>
-                    <li>פיתוח שפה רגשית ואמפתיה כלפי האחר</li>
-                    <li>חיזוק תחושת השייכות בקבוצה</li>
-                </ul>
-
-                <p style="margin-top: 20px;">באתר תמצאו גם כלים נוספים שיעזרו להפוך את הקריאה לפעילות<br>
-                משמעותית בגן: מדריך שיחה עם שאלות ותרגילים, הצעות לפעילויות<br>
-                העשרה, והצהרות חיוביות לילדים לחיזוק הדיבור הפנימי שלהם.</p>
-                
-                <p style="margin-top: 30px;"><strong>מתאים במיוחד לגילאי 4 ומעלה, לפעילות בגן, בכיתה, או בקבוצות<br>
-                שיח.</strong></p>
-                
-                <div style="text-align: center; margin-top: 40px;">
-                    <a href="https://wa.me/972585852077" target="_blank" class="cta-button secondary" style="font-size: 1.2rem;" aria-label="מעוניינים בהזמנה לגן - צרו קשר בוואטסאפ - נפתח בחלון חדש">
-                        💚 מעוניינים בהזמנה לגן? צרו קשר בוואטסאפ <span style="font-size: 0.8em;">↗</span>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="benefits-section">
-        <div class="container">
-            <h2>💝 למה להזמין את הספר?</h2>
-            <div class="benefits-grid">
-                <div class="benefit-card">
-                    <h3>💪 ביטחון עצמי שבא מבפנים</h3>
-                    <p>שלא תלוי במה שאחרים אומרים</p>
-                </div>
-                <div class="benefit-card">
-                    <h3>👂 להקשיב ללב</h3>
-                    <p>ולא רק לקולות שמסביב</p>
-                </div>
-                <div class="benefit-card">
-                    <h3>🤝 כלים אמיתיים</h3>
-                    <p>להתמודד עם מילים והערות מהסביבה</p>
-                </div>
-                <div class="benefit-card">
-                    <h3>💬 שיחה שפותחת לב</h3>
-                    <p>הספר מזמין שיח בין הורים לילדים</p>
-                </div>
-                <div class="benefit-card">
-                    <h3>🎨 איורים צבעוניים ומרהיבים</h3>
-                    <p>שמחיים כל רגע בסיפור</p>
-                </div>
+            <h3 style="text-align: center; margin-top: 50px;">👀 הצצה לתוך הספר</h3>
+            <div style="display: grid; gap: 20px; max-width: 900px; margin: 20px auto 0;">
+                <img src="spread1.jpg" alt="עמוד פתוח מתוך הספר: האריה נח בשדה, עם הטקסט המנוקד של פתיחת הסיפור" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(107, 142, 111, 0.15);" loading="lazy">
+                <img src="spread2.jpg" alt="עמוד פתוח מתוך הספר: האריה פוגש את השועל ביער" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(107, 142, 111, 0.15);" loading="lazy">
+                <img src="spread3.jpg" alt="עמוד פתוח מתוך הספר: האריה מביט בבבואה שלו במים" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(107, 142, 111, 0.15);" loading="lazy">
             </div>
         </div>
     </section>
@@ -864,6 +803,58 @@
         </div>
     </section>
 
+    <section class="benefits-section">
+        <div class="container">
+            <h2>💝 למה להזמין את הספר?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <h3>💪 ביטחון עצמי שבא מבפנים</h3>
+                    <p>שלא תלוי במה שאחרים אומרים</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>👂 להקשיב ללב</h3>
+                    <p>ולא רק לקולות שמסביב</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>🤝 כלים אמיתיים</h3>
+                    <p>להתמודד עם מילים והערות מהסביבה</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>💬 שיחה שפותחת לב</h3>
+                    <p>הספר מזמין שיח בין הורים לילדים</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>🎨 איורים צבעוניים ומרהיבים</h3>
+                    <p>שמחיים כל רגע בסיפור</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="who-section">
+        <div class="container">
+            <h2>💝 למי הספר מתאים?</h2>
+            <div class="who-grid">
+                <div class="who-card">
+                    <div class="icon">👶</div>
+                    <p><strong>ילדים בגילאי<br>4 ומעלה</strong></p>
+                </div>
+                <div class="who-card">
+                    <div class="icon">👨‍👩‍👧</div>
+                    <p><strong>הורים שמבקשים<br>לחזק את עולמו<br>הרגשי של הילד</strong></p>
+                </div>
+                <div class="who-card">
+                    <div class="icon">🧸</div>
+                    <p><strong>גננות<br>ואנשי חינוך</strong></p>
+                </div>
+                <div class="who-card">
+                    <div class="icon">🎁</div>
+                    <p><strong>מתנה עם<br>משמעות אמיתית</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section style="background: #FAF7F2; padding: 50px 20px; text-align: center;">
         <div class="container">
             <a href="#order" class="cta-button">📚 להזמנת הספר</a>
@@ -892,31 +883,34 @@
                 <div class="price-main">55 ₪ <span style="font-size: 0.85em;">(במקום 78 ₪)</span></div>
 
                 <p style="text-align: center; font-size: 1.05rem; color: #5A4A3A; line-height: 1.8; margin: 10px 0 0 0;">
-                    📦 משלוח 15 ₪, וברכישת 2 ספרים ומעלה: משלוח חינם.<br>
+                    📦 משלוח 15 ₪ לנקודת איסוף, וברכישת 2 ספרים ומעלה: משלוח חינם.<br>
                     🏡 איסוף עצמי מהוד השרון בתיאום מראש: כתבו לי בפרטי.
+                    <!-- זמן הגעה: למחוק את סימני ההערה ולמלא את מספר הימים
+                    <br>🚚 הספר מגיע תוך X ימי עסקים
+                    -->
                 </p>
 
                 <!-- Two CTA Buttons -->
                 <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin: 30px 0;">
                     <div style="text-align: center; flex: 1; min-width: 280px; max-width: 400px;">
-                        <a href="https://pay.grow.link/086991300a1ce6010c120d10d41c5567-MjkzOTA5NQ" class="cta-button" target="_blank" rel="noopener noreferrer" style="background: linear-gradient(135deg, #196F3D 0%, #145A32 100%); color: white; border: 2px solid #0E6027; display: block; padding: 20px; font-size: 1.3rem; box-shadow: 0 6px 20px rgba(25, 111, 61, 0.3); animation: pulseGreen 3s ease-in-out infinite;" aria-label="רכישת ספר בודד עם משלוח - נפתח בחלון חדש">
-                            🦁 ספר + משלוח
+                        <a href="https://pay.grow.link/086991300a1ce6010c120d10d41c5567-MjkzOTA5NQ" class="cta-button" target="_blank" rel="noopener noreferrer" style="background: linear-gradient(135deg, #196F3D 0%, #145A32 100%); color: white; border: 2px solid #0E6027; display: block; padding: 20px; font-size: 1.3rem; box-shadow: 0 6px 20px rgba(25, 111, 61, 0.3); animation: pulseGreen 3s ease-in-out infinite;" aria-label="ספר אחד, 70 ₪ כולל משלוח - נפתח בחלון חדש">
+                            🦁 ספר אחד: 70 ₪ כולל משלוח
                         </a>
                         <p style="margin-top: 10px; font-size: 0.95rem; color: #5A4A3A;">
-                            📦 55 ₪ + 15 ₪ בלבד משלוח מהיר לנקודת איסוף
+                            55 ₪ לספר + 15 ₪ משלוח לנקודת איסוף. את המשלוח בוחרים בשלב הפרטים.
                         </p>
                         <img src="qr-single.png" alt="QR להזמנת ספר בודד" style="max-width: 150px; margin-top: 10px; border-radius: 10px;">
                     </div>
                     
                     <div style="text-align: center; flex: 1; min-width: 280px; max-width: 400px;">
-                        <a href="https://pay.grow.link/84b8efca5c96dfdd3694de350b55fb5a-MzIzNTE5OQ" class="cta-button" target="_blank" rel="noopener noreferrer" style="background: linear-gradient(135deg, #196F3D 0%, #145A32 100%); color: white; border: 2px solid #0E6027; display: block; padding: 20px; font-size: 1.3rem; box-shadow: 0 6px 20px rgba(25, 111, 61, 0.4); animation: pulseGreen 3s ease-in-out 1.5s infinite;" aria-label="רכישת ספרים עם משלוח חינם - נפתח בחלון חדש">
-                            🎁 רכישת ספרים • משלוח חינם
+                        <a href="https://pay.grow.link/84b8efca5c96dfdd3694de350b55fb5a-MzIzNTE5OQ" class="cta-button" target="_blank" rel="noopener noreferrer" style="background: linear-gradient(135deg, #196F3D 0%, #145A32 100%); color: white; border: 2px solid #0E6027; display: block; padding: 20px; font-size: 1.3rem; box-shadow: 0 6px 20px rgba(25, 111, 61, 0.4); animation: pulseGreen 3s ease-in-out 1.5s infinite;" aria-label="2 ספרים ומעלה עם משלוח חינם - נפתח בחלון חדש">
+                            🎁 2 ספרים ומעלה: משלוח חינם
                             <div style="font-size: 0.85rem; margin-top: 8px; opacity: 0.95;">
-                                *2 ספרים ומעלה
+                                2 ספרים: 110 ₪, בלי תוספת משלוח
                             </div>
                         </a>
                         <p style="margin-top: 10px; font-size: 0.95rem; color: #196F3D; font-weight: 700;">
-                            🔥 הכי משתלם: משלוח חינם ב-2 ספרים ומעלה!
+                            🔥 הכי משתלם, ומתאים גם למתנה
                         </p>
                         <img src="qr-bundle.png" alt="QR להזמנת 2 ספרים ומעלה" style="max-width: 150px; margin-top: 10px; border-radius: 10px;">
                     </div>
@@ -941,7 +935,65 @@
                     </a>
                 </div>
 
-                <p class="limited" style="margin-top: 20px;">⚡ מוגבל ל-500 קוראים ראשונים!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="kindergarten-section" id="gan" style="scroll-margin-top: 20px;">
+        <div class="container">
+            <h2>🧸 מתאים גם לגני ילדים</h2>
+            <div class="kindergarten-content">
+                <p><strong>הספר "הָאַרְיֵה שֶׁיָּדַע שֶׁהוּא אַרְיֵה" הוא כלי נהדר לגננות<br>
+                ולמורות שרוצות לפתוח שיחה עם הילדים על זהות, שייכות וביטחון<br>
+                עצמי.</strong></p>
+
+                <p>הסיפור הפשוט מלווה את הילדים דרך מפגש עם מילים שמערערות<br>
+                מבחוץ - ומראה להם איך להביט פנימה, להכיר את עצמם, ולא לתת<br>
+                לכל מילה מבחוץ לקבוע מי הם. הילדים לומדים לראות את הטוב<br>
+                שבתוכם, ומשם - גם את הטוב שקיים באחר שבקבוצה. בנוסף, הסיפור<br>
+                פותח פתח להורים ולגננות לשוחח עם הילד על הדמויות בסיפור,<br>
+                עם מי הוא מזדהה, ומדוע.</p>
+
+                <p>הקראה בקבוצה יכולה לשמש פתיח מצוין לשיחה על:</p>
+                <ul style="text-align: right; max-width: 500px; margin: 0 auto; padding-right: 20px;">
+                    <li>קבלה עצמית וייחודיות של כל ילד</li>
+                    <li>התמודדות עם לחץ חברתי ודחייה</li>
+                    <li>פיתוח שפה רגשית ואמפתיה כלפי האחר</li>
+                    <li>חיזוק תחושת השייכות בקבוצה</li>
+                </ul>
+
+                <p style="margin-top: 20px;">באתר תמצאו גם כלים נוספים שיעזרו להפוך את הקריאה לפעילות<br>
+                משמעותית בגן: מדריך שיחה עם שאלות ותרגילים, הצעות לפעילויות<br>
+                העשרה, והצהרות חיוביות לילדים לחיזוק הדיבור הפנימי שלהם.</p>
+                
+                <h3 style="margin-top: 35px;">🌱 איך זה נראה בגן?</h3>
+                <ol style="text-align: right; max-width: 520px; margin: 0 auto; padding-right: 20px; line-height: 1.9;">
+                    <li><strong>הקראה במעגל:</strong> הספר בכריכה קשה ובגודל 20×20 ס"מ, נוח להראות את האיורים לכל הקבוצה.<!-- אפשר להוסיף: ההקראה לוקחת כ-X דקות --></li>
+                    <li><strong>שיחה אחרי הסיפור:</strong> שאלות מוכנות מהמדריך, למשל עם איזו דמות הילדים מזדהים ולמה.</li>
+                    <li><strong>פעילות המשך:</strong> תרגילים והצהרות חיוביות מהמדריך, לחיזוק הדיבור הפנימי של הילדים.</li>
+                </ol>
+                <p style="margin-top: 15px;"><a href="#guide" style="color: #4A7C59; font-weight: 600;">📖 להצצה במדריך החינמי ⬇️</a></p>
+
+                <p style="margin-top: 30px;"><strong>מתאים במיוחד לגילאי 4 ומעלה, לפעילות בגן, בכיתה, או בקבוצות<br>
+                שיח.</strong></p>
+
+                <p style="margin-top: 15px;">📦 55 ₪ לכל ספר, ובהזמנה של 2 ספרים ומעלה המשלוח חינם.</p>
+                <!-- מקום לפרטי רכישה לגן, להוסיף רק אם נכון:
+                <p>🧾 ניתנת קבלה לתקציב הגן</p>
+                <p>📚 מחיר מיוחד לכמה עותקים: ...</p>
+                -->
+                <h3 style="margin-top: 35px;">💬 מה כתבה גננת שקראה את הספר</h3>
+                <div style="max-width: 520px; margin: 15px auto 0; background: linear-gradient(135deg, #D4AF37 0%, #C9A959 100%); padding: 4px; border-radius: 12px; box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3);">
+                    <div style="background: white; border-radius: 10px; overflow: hidden;">
+                        <img src="feedback16.jpg" alt="גננת כותבת: ממליצה לגננות לקנות את הספר לגן, עם מסרים ברורים לגיל הרך" style="width: 100%; height: auto; display: block;" loading="lazy">
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 40px;">
+                    <a href="https://wa.me/972585852077" target="_blank" class="cta-button secondary" style="font-size: 1.2rem;" aria-label="מעוניינים בהזמנה לגן - צרו קשר בוואטסאפ - נפתח בחלון חדש">
+                        💚 להזמנה לגן ולשאלות: צרו קשר בוואטסאפ <span style="font-size: 0.8em;">↗</span>
+                    </a>
+                </div>
             </div>
         </div>
     </section>
@@ -985,9 +1037,9 @@
         </div>
     </section>
 
-    <section style="background: linear-gradient(135deg, #F5F5F5 0%, #FFFFFF 100%); padding: 60px 20px; border-top: 3px solid #196F3D;">
+    <section id="reviews" style="background: linear-gradient(135deg, #F5F5F5 0%, #FFFFFF 100%); padding: 60px 20px; border-top: 3px solid #196F3D;">
         <div class="container" style="max-width: 1200px;">
-            <h2 style="font-size: 2.3rem; color: #196F3D; margin-bottom: 20px; text-align: center; font-weight: 700;">💛 מה כתבו עלינו?</h2>
+            <h2 style="font-size: 2.3rem; color: #196F3D; margin-bottom: 20px; text-align: center; font-weight: 700;">💛 עוד הורים מספרים</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-top: 50px; align-items: start;">
                 <div style="background: linear-gradient(135deg, #D4AF37 0%, #C9A959 100%); padding: 4px; border-radius: 12px; box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3); transform: rotate(-1.5deg); transition: transform 0.3s ease;">
                     <div style="background: white; border-radius: 10px; overflow: hidden;">
@@ -1019,11 +1071,6 @@
                         <img src="feedback-video.jpg" alt="פידבק על הספר" style="width: 100%; height: auto; display: block;" loading="lazy">
                     </div>
                 </div>
-                <div style="background: linear-gradient(135deg, #D4AF37 0%, #C9A959 100%); padding: 4px; border-radius: 12px; box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3); transform: rotate(1deg); transition: transform 0.3s ease;">
-                    <div style="background: white; border-radius: 10px; overflow: hidden;">
-                        <img src="feedback7.jpg" alt="רציתי להגיד שהספר מקסים" style="width: 100%; height: auto; display: block;" loading="lazy">
-                    </div>
-                </div>
                 <div style="background: linear-gradient(135deg, #D4AF37 0%, #C9A959 100%); padding: 4px; border-radius: 12px; box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3); transform: rotate(-1.8deg); transition: transform 0.3s ease;">
                     <div style="background: white; border-radius: 10px; overflow: hidden;">
                         <img src="feedback10.jpg" alt="יישר כוח על הספר" style="width: 100%; height: auto; display: block;" loading="lazy">
@@ -1034,11 +1081,6 @@
                         <img src="feedback11.jpg" alt="הבן קרא לבת את הספר" style="width: 100%; height: auto; display: block;" loading="lazy">
                     </div>
                 </div>
-                <div style="background: linear-gradient(135deg, #D4AF37 0%, #C9A959 100%); padding: 4px; border-radius: 12px; box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3); transform: rotate(-2deg); transition: transform 0.3s ease;">
-                    <div style="background: white; border-radius: 10px; overflow: hidden;">
-                        <img src="feedback12.jpg" alt="רכשתי ונהניתי מאוד, ממליצה בחום" style="width: 100%; height: auto; display: block;" loading="lazy">
-                    </div>
-                </div>
                 <div style="background: linear-gradient(135deg, #D4AF37 0%, #C9A959 100%); padding: 4px; border-radius: 12px; box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3); transform: rotate(1.6deg); transition: transform 0.3s ease;">
                     <div style="background: white; border-radius: 10px; overflow: hidden;">
                         <img src="feedback13.jpg" alt="ספר עם תוכן מדהים, הבן שלי מאוד התחבר אליו" style="width: 100%; height: auto; display: block;" loading="lazy">
@@ -1047,16 +1089,6 @@
                 <div style="background: linear-gradient(135deg, #D4AF37 0%, #C9A959 100%); padding: 4px; border-radius: 12px; box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3); transform: rotate(-1.4deg); transition: transform 0.3s ease;">
                     <div style="background: white; border-radius: 10px; overflow: hidden;">
                         <img src="feedback14.jpg" alt="כל הכבוד רוני ותודה על הכתיבה היפה" style="width: 100%; height: auto; display: block;" loading="lazy">
-                    </div>
-                </div>
-                <div style="background: linear-gradient(135deg, #D4AF37 0%, #C9A959 100%); padding: 4px; border-radius: 12px; box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3); transform: rotate(2deg); transition: transform 0.3s ease;">
-                    <div style="background: white; border-radius: 10px; overflow: hidden;">
-                        <img src="feedback15.jpg" alt="ספר שהבנות שלי יודעות בעל פה" style="width: 100%; height: auto; display: block;" loading="lazy">
-                    </div>
-                </div>
-                <div style="background: linear-gradient(135deg, #D4AF37 0%, #C9A959 100%); padding: 4px; border-radius: 12px; box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3); transform: rotate(-1.8deg); transition: transform 0.3s ease;">
-                    <div style="background: white; border-radius: 10px; overflow: hidden;">
-                        <img src="feedback16.jpg" alt="מוכשרת, ממליצה לכל אמא לקנות את הספר" style="width: 100%; height: auto; display: block;" loading="lazy">
                     </div>
                 </div>
                 <div style="background: linear-gradient(135deg, #D4AF37 0%, #C9A959 100%); padding: 4px; border-radius: 12px; box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3); transform: rotate(1.5deg); transition: transform 0.3s ease;">
