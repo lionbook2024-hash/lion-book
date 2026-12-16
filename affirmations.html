@@ -133,6 +133,63 @@
         .theme-purple .group-title { color: #6A1B9A; }
         .theme-purple .card { background: linear-gradient(135deg, #F6EEFA 0%, #EEDFF5 100%); color: #5B1885; border: 2px solid #D9B8EA; }
 
+        .gender-toggle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 0 auto 45px auto;
+            color: #6F4E37;
+            font-weight: 600;
+        }
+
+        .toggle-btn {
+            font-family: inherit;
+            font-size: 1.05rem;
+            font-weight: 700;
+            padding: 10px 26px;
+            border-radius: 50px;
+            border: 2px solid #4A7C59;
+            background: white;
+            color: #4A7C59;
+            cursor: pointer;
+        }
+
+        .toggle-btn.active {
+            background: #4A7C59;
+            color: white;
+        }
+
+        .how-to {
+            background: white;
+            border: 2px dashed #B8964F;
+            border-radius: 20px;
+            padding: 30px 28px;
+            max-width: 700px;
+            margin: 20px auto 0 auto;
+        }
+
+        .how-to h2 {
+            color: #4A7C59;
+            font-size: 1.5rem;
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .how-to ul {
+            list-style: none;
+        }
+
+        .how-to li {
+            margin-bottom: 10px;
+            font-size: 1.08rem;
+        }
+
+        .how-to li::before {
+            content: "🦁 ";
+        }
+
         .cta-section {
             text-align: center;
             margin-top: 60px;
@@ -190,53 +247,92 @@
 <main>
     <div class="container">
         <p class="intro">
-            למילים שאנחנו אומרים לעצמנו יש כוח עצום. ריכזנו כאן הצהרות חיוביות, בהשראת הספר "האריה שידע שהוא אריה" - לחזור עליהן יחד עם הילדים, שוב ושוב, עד שהן הופכות לקול פנימי אמיתי.
+            למילים שאנחנו אומרים לעצמנו יש כוח. ריכזנו כאן משפטים קצרים בהשראת הספר "האריה שידע שהוא אריה", לומר יחד עם הילדים מגיל 4. כשחוזרים עליהם בנחת, הם יכולים להפוך לקול פנימי שמלווה את הילד.
         </p>
+
+        <div class="gender-toggle" role="group" aria-label="בחירת לשון">
+            <span>להציג את המשפטים:</span>
+            <button type="button" class="toggle-btn active" data-g="m" aria-pressed="true">👦 לבן</button>
+            <button type="button" class="toggle-btn" data-g="f" aria-pressed="false">👧 לבת</button>
+        </div>
 
         <div class="group theme-gold">
             <div class="group-title">🦁 הקול הפנימי שלי - כשהלב מבולבל</div>
             <div class="cards-grid">
-                <div class="card">אני יודע מי אני, וזה הכוח הגדול ביותר שלי.</div>
-                <div class="card">הלב שלי תמיד אומר לי את האמת.</div>
-                <div class="card">אני מיוחד, ויש לי מקום חשוב בעולם.</div>
+                <div class="card" data-f="אני יודעת מי אני, וזה הכוח הגדול שלי.">אני יודע מי אני, וזה הכוח הגדול שלי.</div>
+                <div class="card" data-f="אני יכולה להקשיב ללב שלי.">אני יכול להקשיב ללב שלי.</div>
+                <div class="card" data-f="אני מיוחדת, ויש לי מקום חשוב בעולם.">אני מיוחד, ויש לי מקום חשוב בעולם.</div>
             </div>
         </div>
 
         <div class="group theme-blue">
-            <div class="group-title">🛡️ מגן האריה שלי - כשאחרים אומרים משהו לא נעים</div>
+            <div class="group-title">🛡️ מגן האריה שלי - כשמישהו אומר משהו לא נעים</div>
             <div class="cards-grid">
-                <div class="card">אני בוחר אילו מילים להכניס אל הלב שלי.</div>
-                <div class="card">לפעמים אחרים רואים רק את עצמם - ואני נשאר אריה.</div>
-                <div class="card">מילים של אחרים חולפות כמו עננים, אבל השמש שלי תמיד נשארת.</div>
+                <div class="card" data-f="אני בוחרת אילו מילים להכניס ללב שלי.">אני בוחר אילו מילים להכניס ללב שלי.</div>
+                <div class="card">מילה לא נעימה לא משנה מי אני.</div>
+                <div class="card" data-f="מילים לא נעימות עוברות כמו עננים, והשמש שלי נשארת בלב ואני מאירה.">מילים לא נעימות עוברות כמו עננים, והשמש שלי נשארת בלב ואני מאיר.</div>
+            </div>
+        </div>
+
+        <div class="group theme-green">
+            <div class="group-title">💛 כשקשה לי</div>
+            <div class="cards-grid">
+                <div class="card" data-f="מותר לי להיות עצובה או כועסת, וזה עובר.">מותר לי להיות עצוב או כועס, וזה עובר.</div>
+                <div class="card" data-f="כשקשה לי, אני נושמת עמוק ומסתכלת אל השמיים.">כשקשה לי, אני נושם עמוק ומסתכל אל השמיים.</div>
+                <div class="card">זה בסדר לבקש עזרה.</div>
+                <div class="card">זה בסדר לטעות, זה בסדר להיות מי שאני בדיוק.</div>
             </div>
         </div>
 
         <div class="group theme-orange">
             <div class="group-title">✨ פשוט להיות אני - בכל בוקר מול המראה</div>
             <div class="cards-grid">
-                <div class="card">אני אוהב את עצמי בדיוק כמו שאני.</div>
-                <div class="card">אני חזק, אמיץ ונהדר.</div>
-                <div class="card">היום אני בוחר להסתכל על הכול בעיניים של אהבה.</div>
+                <div class="card" data-f="אני אוהבת את עצמי בדיוק כמו שאני.">אני אוהב את עצמי בדיוק כמו שאני.</div>
+                <div class="card">כמו שאני, ככה זה מדויק וטוב.</div>
+                <div class="card" data-f="אני חזקה, אמיצה ונהדרת.">אני חזק, אמיץ ונהדר.</div>
+                <div class="card" data-f="היום אני מסתכלת לעצמי בעיניים ורואה מתוכן את הכוחות המיוחדים שבי.">היום אני מסתכל לעצמי בעיניים ורואה מתוכן את הכוחות המיוחדים שבי.</div>
+            </div>
+        </div>
+
+        <div class="group theme-gold">
+            <div class="group-title">🤝 אני והחברים</div>
+            <div class="cards-grid">
+                <div class="card">אני רואה את הטוב שבי, וגם את הטוב שבחברים שלי.</div>
+                <div class="card">כל ילד וכל ילדה מיוחדים, וגם אני.</div>
+                <div class="card">כמו הקשת בשמיים, לכל אחד יש צבע מיוחד ושונה משלו, וכל אחד יפה כמו שהוא בעולם.</div>
+                <div class="card">כיף לי להיות ולשחק עם החברים, וגם כיף לי להיות ולשחק עם עצמי.</div>
             </div>
         </div>
 
         <div class="group theme-green">
             <div class="group-title">🌱 כשהכול חדש - התחלות ומעברים</div>
             <div class="cards-grid">
-                <div class="card">גם במקום חדש, אני נשאר אני.</div>
-                <div class="card">מותר לי לפחד קצת מדברים חדשים, ובכל זאת להיות אמיץ.</div>
-                <div class="card">אני לא צריך שכולם יאהבו אותי - מספיק שאני אוהב את עצמי.</div>
-                <div class="card">כל התחלה לוקחת זמן, ואני נותן לעצמי את הזמן הזה.</div>
+                <div class="card" data-f="גם במקום חדש, אני נשארת אני ואני לומדת להכיר חברים חדשים.">גם במקום חדש, אני נשאר אני ואני לומד להכיר חברים חדשים.</div>
+                <div class="card" data-f="מותר לי לפחד מדברים חדשים שאני לא מכירה. אני סומכת על עצמי שאתגבר בכל יום יותר ויותר.">מותר לי לפחד מדברים חדשים שאני לא מכיר. אני סומך על עצמי שאתגבר בכל יום יותר ויותר.</div>
+                <div class="card" data-f="גם כשמישהו לא רוצה לשחק איתי, אני עדיין אהובה. כשיכירו אותי יאהבו את מי שאני. אני רק מוסיפה עוד אור לעולם.">גם כשמישהו לא רוצה לשחק איתי, אני עדיין אהוב. כשיכירו אותי יאהבו את מי שאני. אני רק מוסיף עוד אור לעולם.</div>
+                <div class="card" data-f="כל התחלה לוקחת זמן, ואני יודעת שכל יום יהיה יותר טוב מאתמול.">כל התחלה לוקחת זמן, ואני יודע שכל יום יהיה יותר טוב מאתמול.</div>
+                <div class="card" data-f="אני מתרגשת לקראת התחלה חדשה, סומכת על עצמי ושמחה שיש לי את עצמי. אני אהובה בעולם.">אני מתרגש לקראת התחלה חדשה, סומך על עצמי ושמח שיש לי את עצמי. אני אהוב בעולם.</div>
             </div>
         </div>
 
         <div class="group theme-purple">
             <div class="group-title">🌟 אומץ לנסות</div>
             <div class="cards-grid">
-                <div class="card">מותר לי לטעות - זה חלק מללמוד ולגדול.</div>
-                <div class="card">אני מנסה, גם כשזה קצת מפחיד.</div>
-                <div class="card">כל פעם שאני מנסה, אני נהיה חזק יותר.</div>
+                <div class="card">מותר לי לטעות, זה חלק מללמוד ולגדול.</div>
+                <div class="card">אני עושה מה שמרגיש לי נכון בלב, גם כשזה קצת מפחיד.</div>
+                <div class="card" data-f="כל פעם שאני מקשיבה ללב שלי, אני נהיית חזקה יותר בתוכי.">כל פעם שאני מקשיב ללב שלי, אני נהיה חזק יותר בתוכי.</div>
             </div>
+        </div>
+
+        <div class="how-to">
+            <h2>💡 איך משתמשים?</h2>
+            <ul>
+                <li>הילד בוחר משפט אחד שהכי מתאים לו היום.</li>
+                <li>אומרים אותו יחד: לפני השינה, מול המראה, או מציירים אותו ומדביקים על המקרר.</li>
+                <li>לילדים שעוד לא קוראים: המבוגר אומר, והילד חוזר אחריו.</li>
+                <li>בלי לחץ. אם הילד לא רוצה להגיד היום, זה בסדר.</li>
+                <li>אם הילד אומר "זה לא נכון", לא מתווכחים. מקשיבים, שואלים מה הוא מרגיש, ובוחרים יחד משפט אחר.</li>
+            </ul>
         </div>
 
         <div class="cta-section">
@@ -250,5 +346,31 @@
     <p>© 2026 רוני קמפיאס | כל הזכויות שמורות | האריה שידע שהוא אריה</p>
 </footer>
 
+<script>
+document.querySelectorAll('.card').forEach(function(c){ c.dataset.m = c.textContent; });
+document.querySelectorAll('.toggle-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+        var g = btn.dataset.g;
+        document.querySelectorAll('.toggle-btn').forEach(function(b){
+            var on = b === btn;
+            b.classList.toggle('active', on);
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        document.querySelectorAll('.card').forEach(function(c){
+            c.textContent = (g === 'f' && c.dataset.f) ? c.dataset.f : c.dataset.m;
+        });
+    });
+});
+</script>
+
+<!-- UserWay Accessibility Widget -->
+<script>
+(function(d){
+var s = d.createElement("script");
+s.setAttribute("data-account", "xGwDj6LJ4X");
+s.setAttribute("src", "https://cdn.userway.org/widget.js");
+(d.body || d.head).appendChild(s);
+})(document);
+</script>
 </body>
 </html>
